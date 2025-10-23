@@ -278,6 +278,7 @@ body {
   width: 420px;
   height: 420px;
   left: -80px;
+
   top: 20%;
   background: radial-gradient(circle at 30% 30%, rgba(255,215,0,0.45), rgba(255,155,0,0.05));
   animation: floatX 8s ease-in-out infinite;
@@ -1071,6 +1072,8 @@ body {
   .contacts-wrapper { flex-direction:column; }
   .contacts-info { width:100%; display:flex; flex-direction:column; gap:0.8rem; }
   .contacts-form { width:100%; }
+  /* Stack input fields vertically on mobile so email appears under name */
+  .contacts-form .form-row:not(.form-actions) { display:flex; flex-direction:column; gap:0.6rem; }
 }
 .social-btn:hover { transform: translateY(-3px); box-shadow:0 8px 18px rgba(0,0,0,0.12); }
 

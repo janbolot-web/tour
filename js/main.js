@@ -617,6 +617,35 @@ function initApp() {
             translateAll(saved);
         }
     })(0);
+
+    // Mobile nav (hamburger) toggle
+    try {
+        const nav = document.querySelector('.nav');
+        const hamburger = document.querySelector('.hamburger');
+        const menuLinks = document.querySelectorAll('.nav .menu a');
+        if (hamburger && nav) {
+            hamburger.addEventListener('click', () => {
+                const open = nav.classList.toggle('open');
+                hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+
+            menuLinks.forEach(a => a.addEventListener('click', () => {
+                // close menu after clicking a link (mobile)
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    hamburger.setAttribute('aria-expanded','false');
+                }
+            }));
+
+            // close menu when resizing to desktop
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 900 && nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    hamburger.setAttribute('aria-expanded','false');
+                }
+            });
+        }
+    } catch (err) { console.warn('mobile nav init failed', err); }
 }
 
 // Run initApp immediately if DOM is already loaded, otherwise wait for DOMContentLoaded
