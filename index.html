@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyJet - Tours in Kyrgyzstan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">EasyJet</div>
+            <ul class="menu">
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#tours" data-i18n="nav.tours">Tours</a></li>
+                <li><a href="#private" data-i18n="nav.private">Private Tours</a></li>
+                <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+                <li><a href="#rent" data-i18n="nav.rent">Car Rental</a></li>
+                <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+            </ul>
+            <div class="nav-right"> 
+                <select class="language-select">
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+                <a class="login-btn contact-btn" href="#contact" data-i18n="btn.contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <section id="home" class="hero">
+        <div class="carousel">
+                <div class="carousel-slides">
+                    <div class="carousel-slide active">
+                        <img src="images/hero1.jpg" alt="Mountain landscape">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/hero2.jpg" alt="Traditional culture">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/hero3.jpg" alt="Nature views">
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev">&lt;</button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="carousel-btn next">&gt;</button>
+                </div>
+            </div>
+            <!-- overlay and decorative blobs -->
+            <div class="hero-overlay"></div>
+            <div class="hero-blob blob-a" aria-hidden="true"></div>
+            <div class="hero-blob blob-b" aria-hidden="true"></div>
+            <div class="hero-content reveal reveal-left">
+                <h1 data-i18n="hero.title">Kyrgyzstan: Where Ancient Traditions Come Alive with Every Step and Hospitality Warms the Soul</h1>
+                <p data-i18n="hero.subtitle">Feel the spirit of nomadic freedom and breathe in the pure mountain air in Kyrgyzstan. Here, ancient customs come to life, and untouched nature brings peace and wonder. Welcome to the heart of Central Asia!</p>
+            </div>
+        </section>
+
+    <section id="tours" class="popular-directions">
+            <h2 data-i18n="popular.title">Popular Destinations</h2>
+            <div class="direction-filters">
+                <button class="active" data-i18n="dir.active">Active Recreation</button>
+                <button data-i18n="dir.business">Business Tourism</button>
+                <button data-i18n="dir.cultural">Cultural Tourism</button>
+                <button data-i18n="dir.extreme">Extreme</button>
+                <button data-i18n="dir.sports">Sports</button>
+            </div>
+            <div class="tours-container">
+                <div class="tours-filter">
+                    <select class="filter-location">
+                        <option value="" data-i18n="filter.location">Location</option>
+                    </select>
+                    <select class="filter-duration">
+                        <option value="" data-i18n="filter.duration">Duration</option>
+                    </select>
+                    <select class="filter-price">
+                        <option value="" data-i18n="filter.price">By Price</option>
+                    </select>
+                </div>
+                <div class="tours-grid">
+                    <div class="tour-card reveal reveal-bottom">
+                        <div class="tour-carousel">
+                            <div class="tour-slides">
+                                <div class="tour-slide active">
+                                    <img src="images/alamedin1.jpg" alt="Alamedin Gorge view 1">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/alamedin2.jpg" alt="Alamedin Gorge view 2">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/alamedin3.jpg" alt="Alamedin Gorge view 3">
+                                </div>
+                            </div>
+                            <div class="tour-carousel-nav">
+                                <span class="tour-dot active"></span>
+                                <span class="tour-dot"></span>
+                                <span class="tour-dot"></span>
+                            </div>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Tour to Alamedin Gorge</h3>
+                            <p class="tour-type"><span class="label" data-i18n="label.tour_type">Tour Type:</span> <span>Horseback Riding</span></p>
+                            <p class="tour-company"><span class="label" data-i18n="label.company">Company:</span> <span>Kettic</span></p>
+                            <p class="tour-duration"><span class="label" data-i18n="label.duration">Duration:</span> <span>12 hours</span></p>
+                            <p class="tour-description">Located forty kilometers from Bishkek, the Alamedin Gorge is a magnificent place for relaxation.</p>
+                            <div class="tour-price">
+                                <span>2000 C</span>
+                                <span>$27</span>
+                            </div>
+                            <button class="detail-btn" data-i18n="btn.details">Details</button>
+                        </div>
+                    </div>
+                    <div class="tour-card reveal reveal-bottom">
+                        <div class="tour-carousel">
+                            <div class="tour-slides">
+                                <div class="tour-slide active">
+                                    <img src="images/ala-archa1.jpg" alt="Ala-Archa view 1">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/ala-archa2.jpg" alt="Ala-Archa view 2">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/ala-archa3.jpg" alt="Ala-Archa view 3">
+                                </div>
+                            </div>
+                            <div class="tour-carousel-nav">
+                                <span class="tour-dot active"></span>
+                                <span class="tour-dot"></span>
+                                <span class="tour-dot"></span>
+                            </div>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Tour to Ala-Archa</h3>
+                            <p class="tour-type"><span class="label" data-i18n="label.tour_type">Tour Type:</span> <span>Horseback Riding</span></p>
+                            <p class="tour-company"><span class="label" data-i18n="label.company">Company:</span> <span>Kettic</span></p>
+                            <p class="tour-duration"><span class="label" data-i18n="label.duration">Duration:</span> <span>12 hours</span></p>
+                            <p class="tour-description">Located in a picturesque area, Ala-Archa National Park offers breathtaking mountain views and hiking trails.</p>
+                            <div class="tour-price">
+                                <span>2000 C</span>
+                                <span>$27</span>
+                            </div>
+                            <button class="detail-btn" data-i18n="btn.details">Details</button>
+                        </div>
+                    </div>
+                    <div class="tour-card reveal reveal-bottom">
+                        <div class="tour-carousel">
+                            <div class="tour-slides">
+                                <div class="tour-slide active">
+                                    <img src="images/karavshin1.jpg" alt="Karavshin Peak view 1">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/karavshin2.jpg" alt="Karavshin Peak view 2">
+                                </div>
+                                <div class="tour-slide">
+                                    <img src="images/karavshin3.jpg" alt="Karavshin Peak view 3">
+                                </div>
+                            </div>
+                            <div class="tour-carousel-nav">
+                                <span class="tour-dot active"></span>
+                                <span class="tour-dot"></span>
+                                <span class="tour-dot"></span>
+                            </div>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Tour to Karavshin Peak</h3>
+                            <p class="tour-type"><span class="label" data-i18n="label.tour_type">Tour Type:</span> <span>Horseback Riding</span></p>
+                            <p class="tour-company"><span class="label" data-i18n="label.company">Company:</span> <span>Kettic</span></p>
+                            <p class="tour-duration"><span class="label" data-i18n="label.duration">Duration:</span> <span>12 hours</span></p>
+                            <p class="tour-description">Experience the majestic beauty of Karavshin Peak, one of Kyrgyzstan's most impressive mountain destinations.</p>
+                            <div class="tour-price">
+                                <span>2000 C</span>
+                                <span>$27</span>
+                            </div>
+                            <button class="detail-btn" data-i18n="btn.details">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section id="private" class="private-tours">
+            <h2 data-i18n="private.title">Private Tours</h2>
+            <p data-i18n="private.subtitle">You can also create your own tour</p>
+            <div class="tour-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Choose Your Locations</h3>
+                    <p>If these locations are available on the site</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Select Your Dates</h3>
+                    <p>If tour guides are available on these days</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Wait for Tour Guide Response</h3>
+                    <p>All specialists are professionals</p>
+                </div>
+            </div>
+            <button class="create-tour-btn" data-i18n="btn.create">Create Tour</button>
+        </section>
+
+    <section id="blog" class="blog">
+            <h2 data-i18n="blog.title">Blog about Kyrgyzstan</h2>
+            <div class="blog-categories">
+                <button class="active">Nature</button>
+                <button>Culture</button>
+                <button>Cuisine</button>
+                <button>Active Recreation</button>
+                <button>Health</button>
+            </div>
+            <div class="blog-slider">
+                <div class="blog-cards">
+                    <div class="blog-card reveal reveal-right" data-images="images/alamedin1.jpg, images/alamedin2.jpg, images/alamedin3.jpg">
+                        <div class="blog-image">
+                            <img src="images/alamedin1.jpg" alt="Grigor Gorge">
+                            <div class="blog-dots">
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                            </div>
+                            <div class="blog-overlay">
+                                <h3>Grigor Gorge</h3>
+                                <p>Forty kilometers from Bishkek lies the Alamedin Gorge — a wonderful place for relaxed recreation.</p>
+                                <a href="#" class="read-more" data-i18n="btn.read">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="blog-card reveal reveal-left" data-images="images/ala-archa1.jpg, images/ala-archa2.jpg, images/ala-archa3.jpg">
+                        <div class="blog-image">
+                            <img src="images/ala-archa1.jpg" alt="Alamedin Gorge">
+                            <div class="blog-dots">
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                            </div>
+                            <div class="blog-overlay">
+                                <h3>Alamedin Gorge</h3>
+                                <p>Forty kilometers from Bishkek lies the Alamedin Gorge — a wonderful place for relaxed recreation.</p>
+                                <a href="#" class="read-more" data-i18n="btn.read">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="blog-card reveal reveal-right" data-images="images/karavshin1.jpg, images/karavshin2.jpg, images/karavshin3.jpg">
+                        <div class="blog-image">
+                            <img src="images/karavshin1.jpg" alt="Life in the Mountains">
+                            <div class="blog-dots">
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                                <span class="blog-dot"></span>
+                            </div>
+                            <div class="blog-overlay">
+                                <h3>Life in the Mountains</h3>
+                                <p>Forty kilometers from Bishkek lies the Alamedin Gorge — a wonderful place for relaxed recreation.</p>
+                                <a href="#" class="read-more" data-i18n="btn.read">Read more</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section id="rent" class="car-rental">
+            <h2 data-i18n="rent.title">Car Rental</h2>
+            <div class="rental-header">
+                <h3 data-i18n="rent.all">All Cars</h3>
+                <div class="filters">
+                    <select class="car-brand">
+                        <option value="">Car Brand</option>
+                    </select>
+                    <select class="seats">
+                        <option value="">Number of Seats</option>
+                    </select>
+                    <select class="price">
+                        <option value="">By Price</option>
+                    </select>
+                </div>
+            </div>
+            <div class="cars-grid">
+                <div class="car-card reveal reveal-left">
+                    <div class="car-image">
+                        <img src="images/car1.jpg" alt="TOYOTA 4RUNNER 2012">
+                        <div class="car-dots">
+                            <span class="car-dot active"></span>
+                            <span class="car-dot"></span>
+                            <span class="car-dot"></span>
+                        </div>
+                        <div class="car-logo">EasyJet</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-subtitle">Perfect for mountains</div>
+                        <div class="car-details">
+                            <div class="detail">
+                                <span class="label">Brand:</span>
+                                <span class="value">TOYOTA 4RUNNER 2012</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Car type:</span>
+                                <span class="value">SUV</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Transmission:</span>
+                                <span class="value">Automatic</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Seats:</span>
+                                <span class="value">5</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Deposit:</span>
+                                <span class="value">15 000 с - $190</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">2000 с - $27</span>
+                                <span class="period">per day</span>
+                            </div>
+                        </div>
+                        <button class="book-btn" data-i18n="btn.book">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card reveal reveal-right">
+                    <div class="car-image">
+                        <img src="images/car2.jpg" alt="HYUNDAI SONATA 2020">
+                        <div class="car-dots">
+                            <span class="car-dot active"></span>
+                            <span class="car-dot"></span>
+                            <span class="car-dot"></span>
+                        </div>
+                        <div class="car-logo">EasyJet</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-subtitle">Perfect for city</div>
+                        <div class="car-details">
+                            <div class="detail">
+                                <span class="label">Brand:</span>
+                                <span class="value">HYUNDAI SONATA 2020</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Car type:</span>
+                                <span class="value">Sedan</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Transmission:</span>
+                                <span class="value">Automatic</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Seats:</span>
+                                <span class="value">5</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Deposit:</span>
+                                <span class="value">15 000 с - $190</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">2000 с - $27</span>
+                                <span class="period">per day</span>
+                            </div>
+                        </div>
+                        <button class="book-btn" data-i18n="btn.book">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card reveal reveal-left">
+                    <div class="car-image">
+                        <img src="images/car3.jpg" alt="KIA K5 2024">
+                        <div class="car-dots">
+                            <span class="car-dot active"></span>
+                            <span class="car-dot"></span>
+                            <span class="car-dot"></span>
+                        </div>
+                        <div class="car-logo">EasyJet</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-subtitle">Perfect for city</div>
+                        <div class="car-details">
+                            <div class="detail">
+                                <span class="label">Brand:</span>
+                                <span class="value">KIA K5 2024</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Car type:</span>
+                                <span class="value">Sedan</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Transmission:</span>
+                                <span class="value">Automatic</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Seats:</span>
+                                <span class="value">5</span>
+                            </div>
+                            <div class="detail">
+                                <span class="label">Deposit:</span>
+                                <span class="value">15 000 с - $190</span>
+                            </div>
+                            <div class="price-info">
+                                <span class="price">2000 с - $27</span>
+                                <span class="period">per day</span>
+                            </div>
+                        </div>
+                        <button class="book-btn" data-i18n="btn.book">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="about" class="testimonials reveal reveal-top stagger">
+    <h2 data-i18n="testimonials.title">Testimonials</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal reveal-left">
+                <div class="testimonial-logo">EasyJet</div>
+                <h3 class="reviewer" data-i18n="testimonial.reviewer">Marina Ivanovna</h3>
+                <p class="quote" data-i18n="testimonial.quote">“We have been working in tourism for many years and know how to organize the trip of your dreams.”</p>
+                <div class="testimonial-image">
+                    <img src="images/alamedin1.jpg" alt="testimonial 1">
+                    <div class="testimonial-dots">
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal reveal-right">
+                <div class="testimonial-logo">EasyJet</div>
+                <h3 class="reviewer" data-i18n="testimonial.reviewer">Marina Ivanovna</h3>
+                <p class="quote" data-i18n="testimonial.quote">“We have been working in tourism for many years and know how to organize the trip of your dreams.”</p>
+                <div class="testimonial-image">
+                    <img src="images/ala-archa1.jpg" alt="testimonial 2">
+                    <div class="testimonial-dots">
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card reveal reveal-left">
+                <div class="testimonial-logo">EasyJet</div>
+                <h3 class="reviewer" data-i18n="testimonial.reviewer">Marina Ivanovna</h3>
+                <p class="quote" data-i18n="testimonial.quote">“We have been working in tourism for many years and know how to organize the trip of your dreams.”</p>
+                <div class="testimonial-image">
+                    <img src="images/karavshin1.jpg" alt="testimonial 3">
+                    <div class="testimonial-dots">
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                        <span class="t-dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <!-- Contacts section -->
+    <section id="contacts" class="contacts reveal reveal-top">
+        <div class="contacts-container">
+            <h2 data-i18n="contacts.title">Contact Us</h2>
+            <p class="contacts-sub" data-i18n="contacts.subtitle">Write to us or follow on social media</p>
+
+            <div class="contacts-wrapper">
+                <form class="contacts-form" novalidate>
+                    <div class="form-row">
+                        <input type="text" name="name" class="input" data-i18n="contacts.form.name" placeholder="Your name" required />
+                        <input type="email" name="email" class="input" data-i18n="contacts.form.email" placeholder="Your email" required />
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" name="phone" class="input" data-i18n="contacts.form.phone" placeholder="Phone number" />
+                    </div>
+                    <div class="form-row">
+                        <textarea name="message" class="input" rows="4" data-i18n="contacts.form.message" placeholder="Your message"></textarea>
+                    </div>
+                    <div class="form-row form-actions">
+                        <button type="submit" class="btn primary" data-i18n="contacts.form.submit">Send</button>
+                        <div class="form-status" aria-live="polite" style="margin-left:12px"></div>
+                    </div>
+                </form>
+
+                <div class="contacts-info">
+                    <div class="contact-card">
+                        <h4 data-i18n="contacts.email_label">Email</h4>
+                        <a class="smaller" href="mailto:info@easyjet.example">info@easyjet.example</a>
+                    </div>
+                    <div class="contact-card">
+                        <h4 data-i18n="contacts.phone_label">Phone</h4>
+                        <a class="smaller" href="tel:+996555000000">+996 555 000 000</a>
+                    </div>
+                    <div class="contact-card social">
+                        <h4 data-i18n="contacts.socials">Social</h4>
+                        <div class="social-icons">
+                            <a class="social-btn youtube" href="" aria-label="YouTube">
+                                <img class="social-img" src="https://yt3.googleusercontent.com/0-Ru78Cq7XmqkbiQgBJ9qaEE-UvXmkapEIwBq26k5WdL_IGmFA6FdS0xes-cZEtr3O_4LcQF8Dc=s900-c-k-c0x00ffffff-no-rj" data-src="" alt="YouTube">
+                                <span class="social-name">YouTube</span>
+                            </a>
+                            <a class="social-btn telegram" href="" aria-label="Telegram">
+                                <img class="social-img" src="https://webogram.org/img/Logo.svg" data-src="" alt="Telegram">
+                                <span class="social-name">Telegram</span>
+                            </a>
+                            <a class="social-btn instagram" href="" aria-label="Instagram">
+                                <img class="social-img" src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" data-src="" alt="Instagram">
+                                <span class="social-name">Instagram</span>
+                            </a>
+                            <a class="social-btn whatsapp" href="" aria-label="WhatsApp">
+                                <img class="social-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/250px-WhatsApp.svg.png" data-src="" alt="WhatsApp">
+                                <span class="social-name">WhatsApp</span>
+                            </a>
+                            <a class="social-btn email" href="mailto:info@easyjet.example" aria-label="Email">
+                                <img class="social-img" src="https://thumbs.dreamstime.com/b/%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-201003176.jpg" data-src="" alt="Email">
+                                <span class="social-name">Email</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+    <div id="contact" class="footer-top">
+            <div class="footer-container">
+                <div class="footer-col footer-about">
+                    <div class="logo">EasyJet</div>
+                    <p>Discover Kyrgyzstan with expert local guides. We create unforgettable tours and tailor experiences to you.</p>
+                </div>
+                <div class="footer-col footer-links">
+                    <h4 data-i18n="footer.links">Quick Links</h4>
+                    <ul>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#private">Private Tours</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#rent">Car Rental</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contact">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <p>Email: info@easyjet.example</p>
+                    <p>Phone: +996 555 000 000</p>
+                    <p>Address: Bishkek, Kyrgyzstan</p>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h4 data-i18n="footer.news">Newsletter</h4>
+                    <p data-i18n="footer.news_desc">Subscribe to get updates and offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" />
+                        <button type="submit" data-i18n="newsletter.subscribe">Subscribe</button>
+                    </form>
+                    <div class="socials">
+                        <a href="#" class="social">FB</a>
+                        <a href="#" class="social">IG</a>
+                        <a href="#" class="social">TW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="partners-row">
+                    <!-- partners logos could go here -->
+                </div>
+                <div class="copyright">&copy; <span id="year"></span> EasyJet. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
